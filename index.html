@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Michelle Massagens | Massagem e Massoterapia em Copacabana</title>
 <meta name="description" content="Conheça a Michelle Massagens em Copacabana, Rio de Janeiro. Atendimento em massagem relaxante e massoterapia. Entre em contato e consulte os horários.">
 <meta name="theme-color" content="#2b4129">
@@ -10,6 +10,14 @@
 <meta property="og:description" content="Um espaço acolhedor para relaxar, desacelerar e reservar um momento de cuidado para você.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://rodrigoaubr.github.io/michele-massagem/">
+<meta property="og:site_name" content="Michelle Massagens – Copacabana">
+<meta property="og:image" content="https://rodrigoaubr.github.io/michele-massagem/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da Michelle Massagens sobre fundo verde">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rodrigoaubr.github.io/michele-massagem/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='28' fill='%232b4129'/%3E%3Cg fill='none' stroke='%23e9dfc4' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M60 100C34 92 24 64 56 24'/%3E%3Cpath d='M60 100C88 90 98 62 70 34'/%3E%3Cpath d='M60 100C48 82 50 62 62 44'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +27,8 @@
   "@context": "https://schema.org",
   "@type": "HealthAndBeautyBusiness",
   "name": "Michelle Massagens – Copacabana",
+  "url": "https://rodrigoaubr.github.io/michele-massagem/",
+  "image": "https://rodrigoaubr.github.io/michele-massagem/og-image.jpg",
   "description": "Massagem relaxante e massoterapia em Copacabana, Rio de Janeiro.",
   "telephone": "+55 21 99335-1520",
   "address": {
@@ -29,7 +39,12 @@
     "postalCode": "22071-000",
     "addressCountry": "BR"
   },
-  "areaServed": "Copacabana, Rio de Janeiro"
+  "areaServed": "Copacabana, Rio de Janeiro",
+  "hasMap": "https://www.google.com/maps/place/Michelle+Massagens+-+Copacabana/data=!4m2!3m1!1s0x0:0x8b8afb6939cfc95f",
+  "sameAs": [
+    "https://www.instagram.com/vilaparquestudio/",
+    "https://www.google.com/maps/place/Michelle+Massagens+-+Copacabana/data=!4m2!3m1!1s0x0:0x8b8afb6939cfc95f"
+  ]
 }
 </script>
 <style>
@@ -207,6 +222,18 @@ footer a{text-decoration:none}
 footer a:hover{color:var(--sand);text-decoration:underline;text-underline-offset:4px}
 footer .legal{margin-top:40px;padding-top:22px;border-top:1px solid rgba(233,223,196,.15);font-size:.82rem;color:#92a089;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+/* faq */
+.faq .intro{max-width:760px;margin-bottom:clamp(28px,4vw,52px)}
+.faq-list{max-width:900px;border-top:1px solid rgba(43,65,41,.25)}
+.faq-list details{border-bottom:1px solid rgba(43,65,41,.25)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-family:var(--serif);font-size:clamp(1.2rem,2.2vw,1.55rem);line-height:1.25;min-height:48px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"";flex:none;width:12px;height:12px;border-right:1.5px solid var(--green-700);border-bottom:1.5px solid var(--green-700);transform:rotate(45deg) translateY(-3px);transition:transform .5s var(--ease)}
+.faq-list details[open] summary::after{transform:rotate(-135deg) translate(-3px,-2px)}
+.faq-list summary:hover{color:var(--green-700)}
+.faq-list details p{padding:0 0 24px;color:var(--ink-soft);max-width:68ch}
+.faq-list a{color:var(--green-700);text-underline-offset:3px}
+
 /* instagram */
 .insta{background:var(--paper)}
 .insta .bar{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,32px);flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
@@ -229,7 +256,8 @@ footer .legal{margin-top:40px;padding-top:22px;border-top:1px solid rgba(233,223
 @media (max-width:640px){.igrid{grid-template-columns:repeat(2,1fr)}.ig:nth-child(3){display:none}}
 
 /* floating contact */
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:none;align-items:center;gap:9px;background:var(--green-800);color:var(--paper);padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);border:1.5px solid rgba(233,223,196,.35);transition:transform .6s var(--ease),opacity .4s}
+.nb{white-space:nowrap}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:60;display:none;align-items:center;gap:9px;background:var(--green-800);color:var(--paper);padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);border:1.5px solid rgba(233,223,196,.35);transition:transform .6s var(--ease),opacity .4s}
 .fab svg{width:20px;height:20px}
 .fab.hide{transform:translateY(90px);opacity:0;pointer-events:none}
 
@@ -244,17 +272,67 @@ footer .legal{margin-top:40px;padding-top:22px;border-top:1px solid rgba(233,223
   nav.main a:not(.btn){font-family:var(--serif);font-size:1.9rem;color:var(--sand)!important}
   header.top .menu-btn{position:relative;z-index:2}
   body.menu-open header.top .menu-btn{color:var(--sand)}
-  .hero .wrap{grid-template-columns:1fr}
-  .breath{width:min(80%,360px);margin-top:20px;order:2}
-  .hero{padding-block:110px 100px}
-  .about .wrap,.visit .wrap{grid-template-columns:1fr}
-  .visual{max-width:420px;aspect-ratio:1/1.05}
-  .svc a{grid-template-columns:1fr auto}
-  .svc a p{grid-column:1;grid-row:2}
-  .svc .go{grid-column:2;grid-row:1/3}
-  .why-item:nth-child(n){grid-column:1/-1;margin-top:0}
+  .hero{padding-block:120px 90px}
+  .hero h1{font-size:clamp(2.3rem,5.6vw,3.2rem)}
+  .hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px}
+  .breath{width:100%}
+  .breath .cue{font-size:1.05rem}
+  .about .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px}
+  .visit .wrap{grid-template-columns:1fr}
+  .map,.map iframe{min-height:360px}
+  .why-item:nth-child(2),.why-item:nth-child(4){margin-top:40px}
   .fab{display:inline-flex}
   .scroll-hint{display:none}
+}
+/* mobile */
+@media (max-width:719px){
+  .hero{padding-block:104px 84px;min-height:auto}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:clamp(2.35rem,11vw,3.3rem)}
+  .breath{width:min(74%,320px);margin-top:28px;order:2}
+  .breath .cue{font-size:1.15rem}
+  .hero .actions .btn,.cta .actions .btn,.visit .actions .btn,.about .tag{width:100%;justify-content:center}
+  .hero .meta{margin-top:30px;font-size:.95rem}
+  .about .wrap,.visit .wrap{grid-template-columns:1fr}
+  .visual{width:min(100%,380px);margin-inline:auto;aspect-ratio:1/1.05;max-width:none}
+  .svc a{grid-template-columns:1fr auto;gap:8px 16px}
+  .svc a p{grid-column:1;grid-row:2}
+  .svc .go{grid-column:2;grid-row:1/3;width:46px;height:46px}
+  .why-item:nth-child(n){grid-column:1/-1;margin-top:0}
+  .map,.map iframe{min-height:300px}
+  .info div{grid-template-columns:36px 1fr;gap:12px}
+  footer .row{flex-direction:column;gap:22px}
+  footer .legal{flex-direction:column;font-size:.88rem}
+  .cta h2{max-width:none}
+  .note,.cue small{font-size:.9rem}
+  .logo img{height:44px}
+  .fab{display:inline-flex}
+  .scroll-hint{display:none}
+}
+@media (max-width:380px){
+  .logo img{height:40px}
+  h2{font-size:1.85rem}
+  .btn{padding:.9em 1.2em}
+}
+@media (min-width:1700px){
+  html{font-size:112%}
+  .wrap{max-width:1560px}
+}
+@media (pointer:coarse){
+  .btn{min-height:48px}
+  footer ul a,.info a{display:inline-block;padding-block:.6em}
+  footer ul{gap:0}
+  .menu-btn{width:48px;height:48px}
+}
+@media (hover:none){
+  .svc a:active::before{transform:scaleY(1)}
+  .svc a:active h3{color:var(--paper)}
+  .svc a:active p{color:#d4dcc6}
+}
+@media (max-height:520px) and (max-width:900px){
+  nav.main{gap:12px}
+  nav.main a:not(.btn){font-size:1.4rem}
+  .hero{min-height:auto;padding-block:96px 56px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -301,7 +379,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <section class="hero" id="inicio" aria-labelledby="h1">
   <div class="wrap">
     <div>
-      <h1 id="h1" class="rv">Massagens e bem-estar em <em>Copacabana</em></h1>
+      <h1 id="h1" class="rv">Massagens e <span class="nb">bem-estar</span> em <em>Copacabana</em></h1>
       <p class="lead rv" style="--d:.12s">Um espaço acolhedor para relaxar, desacelerar e reservar um momento de cuidado para você.</p>
       <div class="actions rv" style="--d:.24s">
         <a class="btn btn-sand" data-wa href="https://wa.me/5521993351520?text=Ol%C3%A1!%20Encontrei%20a%20Michelle%20Massagens%20pelo%20site%20e%20gostaria%20de%20conhecer%20os%20servi%C3%A7os%20e%20consultar%20os%20hor%C3%A1rios%20dispon%C3%ADveis%20para%20agendamento." target="_blank" rel="noopener">Agendar pelo WhatsApp <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -396,6 +474,38 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         <h3>No coração de Copacabana</h3>
         <p>Rua Miguel Lemos, 44, fácil de chegar para quem mora ou está hospedado na região.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="intro"><h2 id="h-faq" class="rv">Dúvidas frequentes</h2></div>
+    <div class="faq-list rv" style="--d:.1s">
+      <details>
+        <summary>Quais atendimentos a Michelle Massagens oferece?</summary>
+        <p>A Michelle Massagens, em Copacabana, oferece massagem relaxante, massoterapia e técnicas de massagem voltadas ao relaxamento e ao bem-estar, com atendimento personalizado conforme a necessidade de cada pessoa.</p>
+      </details>
+      <details>
+        <summary>Onde fica a Michelle Massagens?</summary>
+        <p>Na R. Miguel Lemos, 44, Sala 606, em Copacabana, Rio de Janeiro – RJ, CEP 22071-000. Veja o mapa e a rota na seção <a href="#visite">Como chegar</a>.</p>
+      </details>
+      <details>
+        <summary>Como agendar uma sessão?</summary>
+        <p>Pelo WhatsApp ou por telefone, no número (21) 99335-1520. Entre em contato para consultar os horários disponíveis, conhecer os atendimentos e agendar a sua sessão.</p>
+      </details>
+      <details>
+        <summary>Qual é o horário de atendimento?</summary>
+        <p>O perfil da empresa no Google informa que o local está aberto 24 horas. Como a disponibilidade depende da agenda, consulte o horário antes de vir.</p>
+      </details>
+      <details>
+        <summary>Quanto custa e quanto tempo dura a sessão?</summary>
+        <p>A duração e os valores das sessões são informados no contato, pelo WhatsApp ou por telefone.</p>
+      </details>
+      <details>
+        <summary>A massagem substitui um tratamento médico?</summary>
+        <p>Não. Os atendimentos têm foco em relaxamento e bem-estar e não substituem avaliação ou acompanhamento de um profissional de saúde.</p>
+      </details>
     </div>
   </div>
 </section>
